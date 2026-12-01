@@ -105,7 +105,7 @@
     "@types/node": "^24.19.2",
     "charcheck": "^0.4.1",
     "knip": "^6.45.1",
-    "oxfmt": "^0.78.0",
+    "oxfmt": "^0.80.0",
     "oxlint": "^1.93.0",
     "oxlint-tsgolint": "^7.0.2006",
     "typescript": "^7.0.2"
